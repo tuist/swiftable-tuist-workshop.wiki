@@ -1,0 +1,1 @@
+In this workshop we'll learn about Tuist by creating an Xcode project with it and playing with different features.
